@@ -24,3 +24,25 @@
     * Question from Scott: what happens to stories that fall outside of the first version? Trey: will also keep track of these in a backlog in Github.
     * [ ] **Trey and Stephen** to review old app, begin creating user stories/sketches.
     * Stephen: basically 3 parts to app--Voting experience, poll review/educational features, administrative features (including poll creation).
+
+## 190510
+- Decision: should we create a splash page with email capture or leave the beta active? Unfortunately, we can't do both.
+    - [ ] **Emily** to give Stephen DNS access, code to embed [beta signup form](https://actionnetwork.org/forms/rankitvote-rebuild-sign-up), video of past poll
+    - [ ] **Stephen** to take down application, put up form 
+- Strategy discussion: should this app be fun and informal (eg. create your own poll to ranking ice cream) or formal and political (eg. simulating local elections)?
+    - Will anyone be able to create a poll, or only organizers? **DEC: Anybody can create a private poll (link sharing), only FV and friends can create public/featured polls**
+    - Examples: ranking the Oscars, tacos: https://actionnetwork.org/forms/rankyourtacos, GOT https://actionnetwork.org/forms/rank-the-throne
+    - !! Feature Request: results page on desktop
+    - !! FR: embed poll
+- Tension between excite and educate: Which wins? Or are we attempting "edutainment"?
+- Design discussion: what kind of ballot style(s) should be supported?
+    - **DEC: whatever looks best on mobile, preference for interactivity over fidelity to paper**
+- Interview procedure and next step (Emily to thank, let them know Trey will contact them soon)
+- Emily: want to give national partners some early access--how to do this?
+    - Preview of interactive
+    - [ ] **Owen and Emily** to share examples of single-winner and multi-winner results graphics that succeed, and others that fail
+- Decision-making: whose input is binding and whose is optional?
+    - Advisory group (i.e. Stakeholders): Louis, Scott, Erica (Research/Analytics), Drew (Policy), Chris (Design), Eric Ashman (sp?)
+    - Beta testers - non-binding advice as users
+    - Emily is business lead, has final say
+    - [ ] **Trey** to send TY note to beta testers and timeline for this month
