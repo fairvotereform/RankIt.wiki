@@ -16,7 +16,7 @@ Scott's feedback was prioritizing actions, so I put together a prioritization li
 I think there might be some opportunity to show popular public polls on the home page as the first thing you see if you visit the site. You might want to find some polls that people love to vote in (best NBA player of all time, favorite Harry Potter character, ect). That would be a fun way to get introduced to the site. I think in general if people are going to create a poll they don't need a huge button, they know they are going to do it and will find the button whereever it is. Signing in is similar, and doesn't feel that important. 
 
 
-**Keith, a developer, RCV supporter advisor:  **
+**Keith, a developer, RCV supporter advisor:**
 
 One thought: On pages 6 and 7 (second/third round of results tabulation) it might be interesting to color code the percentage bars to indicate votes that were the second choices of people whose first choice was eliminated. E.g., on the Round 2 results, Jordin Sparks would show 31% in one color and 11% in a second color to indicate the second place votes. Similarly, Chris Daughtry would have 31% in the first color and 2% in the second color. Just an idea. It might be out of scope.
 
