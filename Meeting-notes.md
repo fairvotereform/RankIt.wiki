@@ -46,3 +46,19 @@
     - Beta testers - non-binding advice as users
     - Emily is business lead, has final say
     - [ ] **Trey** to send TY note to beta testers and timeline for this month
+
+## 190830
+- Timeline and process for internal (staff + advisor) testing
+    - Ready to go to internal testers Tuesday
+    - Especially concerned about technical accuracy
+    - [ ] Trey to draft email to internal testers, send on 9/3
+- Timeline and process for beta testing
+    - Drip email: sign in and create your own poll, take a poll, read the results
+    - 1st email on 9/9, reminder on 9/13, end on or before 9/20. Bug fixes, final testing through 10/4, ready to launch 10/7.
+    - Does it make sense to include anyone else?
+- Point of contact while Emily and Owen are OOO
+    - Emily OOO 5th-16th
+    - Sangita, for important decisions only: ssigdyal@fairvote.org
+- Version 1.1?
+    - Collect feature requests during beta testing, write up as backlog for potential future contract
+    - Timeline: After Stephen's kid (December), Before June to take advantage of the 2020 media cycle
