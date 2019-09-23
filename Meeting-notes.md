@@ -62,3 +62,16 @@
 - Version 1.1?
     - Collect feature requests during beta testing, write up as backlog for potential future contract
     - Timeline: After Stephen's kid (December), Before June to take advantage of the 2020 media cycle
+
+## 190430
+- Support for IE: DEC will not support (Stephen -- browser sniffing w/ warning?)
+- Utah system of multi-winner --> No decision, Emily & Katie to discuss w/ Sangita, reply by Monday
+    - Rob: "we were hoping RankIt could be part of the educational effort in Utah"
+    - "cities in Utah  (including two this November) use the winner-take-all form of RCV"
+- How do tie breaks work? 
+    - coin toss -- _does this need explaining?_, 
+    - possible that no one gets over the threshold
+- Stephen, what else do you need from this group?
+    - Embedding bug: "iframe converter" needed for FairVote website, Emily to try again and send code
+- Emily and Owen to review language for multi-winner elections
+- Sending to beta testers --> TUESDAY
